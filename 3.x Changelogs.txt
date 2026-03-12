@@ -1,0 +1,206 @@
+[note]: flush permalink by visiting Settings -> Permalinks and click save button.
+[note]: Translation file in folder "Translation/kiranime.pot", use poeditor or any translation (text) editor to edit it.
+
+Version 3.4.4:
+- Fixed: episode importer not working if using html code with double quote
+- Added: Bulgarian (Bulgaria) locale translation
+- Changed: Don't show the scheduled countdown when the time is less than current time.
+- Changed: added an icon to the views display on anime page
+
+Version 3.4.3:
+- Fixed: if sub embed is not filled, then use dub instead (if exists)
+- Changed: Scheduled episode countdown now will use latest episode [if the anime status is "airing" using (anime status slug)] or if scheduled episode exists.
+
+Version 3.4.2:
+- Fixed: importing shortcode/html code using episode importer
+- Fixed: encoding players data
+- Fixed: Episode grabber for movie [episode grabber page] now will always grab first available episode
+- Fixed: Not able to delete notification
+- Removed: anime info on anime page
+
+Version 3.4.1:
+- Fixed: featured not working
+- Fixed: random anime not working
+- Fixed: duration translation and display on anime page
+- Fixed: episode lists height and scroll on load not working
+- Fixed: listing widget for episode not working
+- Fixed: Can't create notification
+- Fixed: can't see the notification
+- Fixed: can't delete notification
+- Changed: share anime on homepage for mobile
+- Changed: ad space now removed if empty
+- Changed: scheduled episode [anime url]
+
+Version 3.4.0:
+- Fixed: footer menu alignment
+- Adjusted: Grabber cooldown timer
+- Adjusted: Episode player sections width. [ override classes: episode-head, episode-head-main-grid ]
+- Added: Popular post anime status filter
+- Added: Footer credit options [Customizer->kiranime: Others -> Footer configuration -> Footer credit]
+
+Version 3.3.8:
+- Fixed: Watchlist pagination not working
+
+Version 3.3.7:
+- Fixed: Single anime grabber not working
+
+Version 3.3.6:
+- Fixed: Season section slider not working
+- Fixed: Stream embed meta field not working sometimes.
+- Fixed: Tags pagination not working
+- Changed: Styling for some widgets
+- Changed: Anime connector between season input
+- Changed: Now anime season is searchable [on anime post editor]
+- Added: Season section navigation
+
+Version 3.3.5:
+- Fixed: Download saving not working if empty
+- Fixed: Ajax search view all url query
+- Fixed: Episode meta field
+- Fixed: Built in cache clear method
+- Changed: Listing styling
+
+
+Version 3.3.4:
+- Fixed: Search query getting added multiple times
+- Fixed: OVA/ONA episode not showing
+- Fixed: Profile upload avatar
+- Fixed: Activation theme module
+
+Version 3.3.3:
+- Fixed: Activation/Deactivation theme module
+- Fixed: Spotlight anime not saved if empty
+- Fixed: More/less synopsys anime page not working
+- Fixed: Tag archive title
+- Fixed: Change random order on advanced search to popular
+- New: Image size for spotlight
+- Updated: Kiranime setup information
+
+Version 3.3.2:
+- Fixed: makeExternalRequest not defined on single grabber
+- Fixed: Episode importer not working
+- Fixed: Related anime setting not working
+- Fixed: Episode grid/list reordering not working
+
+Version 3.3.1:
+- Fixed: Spotlight slider not start automatically
+- Fixed: logout not working
+- Changed: Header side menu styling
+- New: Advanced search now will use auto search on type [ 1 second wait ]
+
+Version 3.3.0:
+- Fixed: RTL menu
+- Fixed: Rx-18 filter not working [ when using season grabber ]
+- Fixed: cache sometimes causing an error.
+- Fixed: Public watchlist is not working correctly.
+- Fixed: Title not changed on watchlist
+- Fixed: Title not changed on advanced search
+- Fixed: Title not changed on widgets
+- Fixed: Error when saving episode without anime.
+- Fixed: Comments watchlist profile link
+- Fixed: View more advanced search query link
+- Fixed: Advanced Search filtering [ season/year ]
+- Fixed: Updating/saving episode will cause infinite loop.
+- Fixed: Kiranime auto embed plugin error.
+- Fixed: Comments PHP warning.
+- Fixed: Built in cache clear not working.
+- Fixed: Can't hide featured section.
+
+- Changed: Display duration now will be normalized.
+- Changed: Episode grid/slider display.
+- Changed: Reindexing [ for search and advanced search ] methods.
+- Changed: Mobile search display.
+- Changed: Grabber process and error handling
+- Changed: Spotlight styling
+- Changed: Stop button on grabber now will kill the process and remove all unprocessed data.
+- Changed: Updated javascript code.
+- Changed: Image thumbnail size for higher res (2x from current size). [ Use "thumbnail regenerator" plugin to regenerate the thumbnails ]
+- Changed: Auto next episode will only show if the embed is "video element" [ either from html directly or shortcode ]
+- Changed: Added extra check for shortcode embed.
+- Changed: Featured section styling.
+
+- Updated: Translation file [ now include all javascript files, backend, frontend ]. [ Read "how to translate.pdf" ]
+
+- New: Now episode grabber will work with movie type.
+- New: Added trending section anime status options
+
+Version 3.2.1:
+- Fixed: if the episode is deleted, then delete it's notification as well.
+- Fixed: Sidebar menu does not working.
+- New: title switcher. only works if title and anime [english meta field] title is available. Only saved in browser [not user account]. [note: will mostly looks like not working if using TMDB as anime source]
+- New: title switcher setting [ kiratools -> settings -> site setting ]
+- Changed: Batch Anime grabber style and options [ Now Season is using select instead of input ]
+- Changed: Optimizing lazy load component.
+- New: Filter or exclude Rx-18 [ hentai ] from season grabber [ MAL Only ]
+- Changed: If no anime with spotlight checkbox is checked while spotlight is enabled, then use default query.
+- Added: Theme update check schedule.
+
+Version 3.2.0:
+- Fixed: removed player box outline
+- Fixed: Anilist Grabber season undefined
+- Fixed: Auto embed did not work
+- Fixed: Scheduled auto grab embed video not working
+- Fixed: Episode notification will now be skipped if the episode is not attached to an anime
+- New: Added randomizer prefix for episode slug and limit it to max 60 characters if enabled
+- New: Improved RTL support
+- Changed: Updated translation [ Need translation for other than ID. how to do it in file: How to translate kiranime theme.pdf ].
+- Changed: JS dependency now uses pseudo-random name suffix to avoid cache on update.
+
+Version 3.1.7:
+- Fixed: can't remove anime from watchlist
+- Fixed: change password on profile page
+- Fixed: registration error
+- Fixed: completed badge not showing
+- Fixed: blank error notification
+- Changed: now removing watchlist only from the watchlist page
+- Fixed: remove the "remove" option if watchlist is visited in public mode.
+- Changed: Simplify the watchlist data response
+- Changed: Kiranime anime listing queries.
+- Changed: Taxonomy archive now will use format: "Taxonomy name: term". example: "Genre: Comedy"
+
+Version 3.1.6:
+- Fixed: Kiranime listing not working when using new filter
+- Fixed: Register form does not stop when the password is not the same.
+- Fixed: Profile page does not work
+
+Version 3.1.5:
+- Added: Listing Widget filter (anime type)
+- Fixed: User change password
+- Changed: share watchlist url structure.
+- Changed: Profile and user page styling.
+- Added: Rewrite rules for watchlist page [ flush your permalink, ref: https://tukutema.com/article/kiranime-theme-first-setup (Setting your WordPress Permalink)].
+- Rework: Watchlist system
+- Added: Watchlist Migrate tools [ Only if you have previous version of kiranime ]
+- Added: watchlist page related settings [ page title, page description ] for SEO purposes.
+- Changed: Now trending section will be hidden if no trending anime found.
+- Changed: Thumbnail size is now optimized to fit the container [ Use Regenerate thumbnail plugin to regenerate instead of creating new size ].
+- Fixed: Notification not working
+- Fixed: Notification styling
+- Fixed: Notification header styling
+
+Version 3.1.1:
+- Fixed: User menu dropdown not working
+
+Version 3.1.0:
+- Rework: Advanced search 
+- Changed: now advanced search will keep the url parameter on reload
+- Changed: now advanced result will be processed on wordpress instead of frontend.
+- Changed: now advanced search result will be cached as html string [ if cache enabled ]
+- Changed: advanced search dropdown option styling.
+- Fixed: Symbol on listing title causing rendering error.
+- Changed: HTML Structure to be more SEO Optimized.
+- Added: Integration with Rank Math SEO Breadcrumb.
+- Added: Anime & Episode Archive Page
+- Fixed: rest api functionality not working when installing wordpress on subfolder
+
+version 3.0.0:
+
+- NEW: License Key is now implemented. Please read "Upgrade to 3.x.txt".
+- Fixed: Saving spotlight is causing error
+- Changed: Layout for Article content [ post ]
+- Added: Article widget
+- Changed: Single post [ Anime, episode ] header now will not stick to top on mobile.
+- Changed: Now episode without anime will be displayed without redirecting to non-existing page.
+- Changed: Now episode without anime will not display anime info or episode list.
+- Changed: Now episode listing widget will show the episode "as it" if no anime is connected.
+- Removed: Migrate image

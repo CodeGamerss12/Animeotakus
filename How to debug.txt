@@ -1,0 +1,14 @@
+How to debug:
+
+- First step
+1. Open your browser console. How to: https://balsamiq.com/support/faqs/browserconsole/
+2. Check if there's an error related to the theme.
+
+- Second step
+1. Enable your wp to debug. How to: https://wpforms.com/developers/how-to-enable-debugging-in-wordpress/
+2. Redo your doing that happened to be an error. If it's related to the theme, search your theme folder name [ default: kiranime_pro ] in the debug.log, if you find it, then send me the error. or just send the debug.log to me.
+
+If you have a problem, please visit: https://bit.ly/kiranime-how-to or use ticket on tukutema.com
+
+Instruction and "how to" will be uploaded there in the form of a video.
+
